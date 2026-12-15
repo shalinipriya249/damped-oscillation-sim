@@ -71,21 +71,6 @@ p{
 
 .enter:hover{transform:translateY(-2px);background:#4b5d7d}
 
-.made-by{
-  position:fixed;
-  right:22px;
-  bottom:18px;
-  color:#73798A;
-  font-size:13px;
-  background:rgba(250,250,255,.72);
-  backdrop-filter:blur(10px);
-  border-radius:99px;
-  padding:8px 13px;
-  box-shadow:0 4px 16px rgba(53,69,104,.10);
-}
-
-.made-by strong{color:#7B68B8}
-
 @media(max-width:700px){
   .landing{width:82vw;margin-left:9vw}
   h1{font-size:clamp(48px,16vw,78px)}
