@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Damped Oscillation Lab</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script type="importmap">
+  {"imports":{
+    "three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+    "three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}
+  </script>
+</head>
+<body>
+  <canvas id="gl"></canvas>
+  <div class="hint">Drag the mass down and release it · drag the background to rotate · scroll to zoom</div>
+  <aside id="panel" class="glass">
+    <div class="brand"><span id="status" class="dot" title="Backend status"></span><span class="eyebrow">PHYSICS LAB · LIVE</span></div>
+    <h1>Damped Oscillations</h1>
+    <div class="sub">m·x″ + b·x′ + k·x = 0 &nbsp;|&nbsp; 3D spring–mass simulator</div>
+    <div id="sliders"></div>
+    <div class="row"><button id="reset">Reset</button><button id="pause">Pause</button></div>
+    <div id="info"></div>
+    <h2>Experiment log</h2>
+    <input id="runname" type="text" placeholder="Run name, e.g. Trial 1" maxlength="60">
+    <div class="row"><button id="rec">Record</button><button id="analyse">Analyse</button><button id="save">Save</button></div>
+    <div id="runinfo" class="note"></div>
+    <div id="measured" class="note"></div>
+    <h2>Saved runs</h2>
+    <div id="history"></div>
+  </aside>
+  <div id="gbox" class="glass"><canvas id="graph"></canvas></div>
+  <div id="credit">Made by <strong>Shalini Priya</strong></div>
+  <div id="toast"></div>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

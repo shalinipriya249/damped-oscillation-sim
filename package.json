@@ -1,0 +1,8 @@
+{
+  "name": "damped-oscillation-sim",
+  "version": "1.0.0",
+  "description": "3D damped oscillation simulator with an Express backend",
+  "main": "server.js",
+  "scripts": { "start": "node server.js", "dev": "node --watch server.js" },
+  "dependencies": { "express": "^4.19.2" }
+}
